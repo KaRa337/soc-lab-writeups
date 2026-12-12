@@ -5,7 +5,7 @@
 **Tools:** Python wtmp parser (`utmp.py`), grep, awk
 
 ## Summary
-[2–3 sentences: an attacker brute-forced SSH, logged in, created a new account for persistence and downloaded a script.]
+[an attacker brute-forced SSH, logged in, created a new account for persistence and downloaded a script.]
 
 ## Timeline (UTC)
 | Time | Event | Source |
