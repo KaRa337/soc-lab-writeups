@@ -10,12 +10,12 @@
 ## Timeline (UTC)
 | Time | Event | Source |
 |---|---|---|
-| [time] | Brute force from [65.2.161.68] begins | auth.log |
-| [06:32:45] | Successful login | auth.log |
+| [time] | Brute force from 65.2.161.68 begins | auth.log |
+| 06:32:45 | Successful login | auth.log |
 | [time] | Session 37 opens | wtmp / auth.log |
 | [time] | New account created (`useradd`) | auth.log |
 | [time] | Script downloaded with `curl` | [source] |
-| [time] | Session closes | auth.log |
+| 06:37:24 | Session closes | auth.log |
 
 ## Evidence
 How I decoded wtmp and matched the attacker's session to auth.log.
@@ -28,8 +28,8 @@ grep "Accepted password" auth.log
 ## IOCs
 | Type | Value | Context |
 |---|---|---|
-| IP | [attacker IP] | Source of brute force and login |
-| Account | [new account name] | Created for persistence |
+| IP | 65.2.161.68 | Source of brute force and login |
+| Account | cyberjunkie | Created for persistence |
 | File | linper.sh | Persistence script downloaded with curl |
 
 ## MITRE ATT&CK
