@@ -11,7 +11,7 @@
 | Time | Event | Source |
 |---|---|---|
 | [time] | Brute force from [65.2.161.68] begins | auth.log |
-| [time] | Successful login | auth.log |
+| [06:32:45] | Successful login | auth.log |
 | [time] | Session 37 opens | wtmp / auth.log |
 | [time] | New account created (`useradd`) | auth.log |
 | [time] | Script downloaded with `curl` | [source] |
